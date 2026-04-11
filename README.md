@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey, I'm Daniel 👋
 
-<!--
-**dinfantemx/dinfantemx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Graphic Designer** focused on **UX/UI Design**, passionate about crafting thoughtful digital experiences through design, strategy, and creativity.
 
-Here are some ideas to get you started:
+Currently, I'm diving into the world of **programming** to expand my skills and better understand the development side of product creation. My goal is to bridge the gap between **design and development** by learning how developers work and building stronger collaboration between both worlds.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Exploring 🚀
+
+* Front-end development fundamentals
+* Developer workflows & best practices
+* Git / GitHub collaboration
+* Writing cleaner, scalable design handoff documentation
+
+## Design Stack 🎨
+
+* Figma
+* Adobe Creative Suite
+* Wireframing & Prototyping
+* Design Systems
+* User Experience Research
+
+## Learning Stack 💻
+
+* HTML / CSS
+* JavaScript
+* Git & GitHub
+
+---
+
+> Always learning, always designing, always building.
+
